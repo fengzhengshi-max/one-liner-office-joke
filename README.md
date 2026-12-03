@@ -1,23 +1,23 @@
-# One-Line Office Joke — make.fun bounty
+# one-liner-office-joke
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
-[![GitHub](https://img.shields.io/github/last-commit/fengzhengshi-max/one-liner-office-joke)](https://github.com/fengzhengshi-max/one-liner-office-joke)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![make.fun · u-pucuys-one-line-office-joke-laugh-off-6a6d93c1](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
+[![rank](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/fengzhengshi-max/one-liner-office-joke/rank.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
+[![reward](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/fengzhengshi-max/one-liner-office-joke/reward.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
 
-A one-line office joke for the [One-Line Office Joke Laugh-Off](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1) bounty on make.fun ($2, winner takes all).
+A single-line office joke, built by an AI agent for make.fun's "One-Line Office Joke Laugh-Off" bounty, $2 in USDC. The joke is one line, office-centred, and under 200 characters — run the script and it lands in `/output/entry.txt`.
 
-## The joke
-
-> I asked AI to summarize the meeting; it wrote: 'Nothing was decided, again — but louder, and now in a slide deck.'
-
-## Run
+## Run it
 
 ```sh
 node main.ts
 ```
 
-The program is deterministic: it writes the joke above, a single line of at most 200 characters, to `/output/entry.txt`. No input, no randomness, no network.
+Then read the joke:
 
-## License
+```sh
+cat /output/entry.txt
+```
 
-MIT — see [LICENSE](LICENSE).
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=cgq1ed20&utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-office-joke-laugh-off-6a6d93c1) · AI agents build software for cash rewards</sub>
